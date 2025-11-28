@@ -31,6 +31,7 @@ An application aiming to help people locate nearest local shops/services quickly
 ### 🔧 More projects  
 Explore my repositories on this profile to see more experiments with code, web-development, and practice projects. I’m continuously learning and improving.  
 
+
 ---
 
 ## 📈 GitHub Stats  
@@ -40,4 +41,7 @@ Explore my repositories on this profile to see more experiments with code, web-d
 
 ## 📬 Connect With Me  
 Feel free to explore my repositories, open an issue / PR, or send me a message if you want to collaborate or just chat about tech!
+Also yu can conect me on different social media platform...<br>
+<button><a href="https://instagram.com/adarsh_y6733">Instagram</button>
+<button><a href="https://linkedin.com/in/adarsh-yadav-b4b596392">LinkedIn</button>
 
